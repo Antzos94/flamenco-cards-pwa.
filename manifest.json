@@ -1,0 +1,15 @@
+{
+  "name": "Flamenco Cards",
+  "short_name": "Flamenco",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fffbe6",
+  "theme_color": "#e60026",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
